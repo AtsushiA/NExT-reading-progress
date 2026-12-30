@@ -12,6 +12,10 @@
  * @package NExT_Reading_Progress
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 $use_custom_width  = ! empty( $attributes['useCustomWidth'] );
 $custom_width      = $attributes['customWidth'] ?? 100;
 $custom_width_unit = $attributes['customWidthUnit'] ?? '%';
