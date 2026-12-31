@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [main]
 
+# GITHUB_TOKEN は読み取り専用で十分（どのジョブも書き込みを必要としない）。
+permissions:
+  contents: read
+
 jobs:
   phpcs:
     name: phpcs
